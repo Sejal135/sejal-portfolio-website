@@ -4,6 +4,7 @@ const roles = [
     company: "XP League",
     location: "Frisco, TX",
     period: "March 2026 - Present",
+    github: "https://github.com/Sejal135/blueslate",
     achievements: [
       "Architected a multi-tenant AI voice GTM platform for solo franchise owners that answers inbound calls 24/7, captures lead data, and books trials autonomously, recovering enrollment leads otherwise lost to missed calls.",
       "Built three synchronized data loops: sub-30s website knowledge ingestion, a real-time inbound voice agent, and automated post-call lead parsing over a multi-tenant Postgres schema enforcing per-tenant data isolation.",
@@ -50,7 +51,20 @@ export default function Experience() {
       <div className="flex flex-col divide-y divide-white/5">
       {roles.map((r, i) => (
         <div key={i} className="py-12 first:pt-0 last:pb-0">
-        <h3 className="mb-1 text-2xl font-bold text-white">{r.title}</h3>
+        <div className="flex items-start justify-between mb-1">
+          <h3 className="text-2xl font-bold text-white">{r.title}</h3>
+          {r.github && (
+            <a
+              href={r.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${r.company} project on GitHub`}
+              className="ml-4 shrink-0 text-base text-zinc-500 hover:text-white transition-colors"
+            >
+              GitHub →
+            </a>
+          )}
+        </div>
         <p className="mb-6 text-xl text-zinc-500">
         {r.company} &middot; {r.location}
       </p>
