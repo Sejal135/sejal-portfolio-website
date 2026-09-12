@@ -4,12 +4,12 @@ const roles = [
     company: "XP League",
     location: "Frisco, TX",
     period: "March 2026 - Present",
-    github: "https://github.com/Sejal135/blueslate",
+    github: "https://github.com/Sejal135/Blueslate",
     achievements: [
-      "Architected a multi-tenant AI voice GTM platform for solo franchise owners that answers inbound calls 24/7, captures lead data, and books trials autonomously, recovering enrollment leads otherwise lost to missed calls.",
-      "Built three synchronized data loops: sub-30s website knowledge ingestion, a real-time inbound voice agent, and automated post-call lead parsing over a multi-tenant Postgres schema enforcing per-tenant data isolation.",
-      "Owned full-stack delivery end-to-end, shipping a TypeScript/NextJS frontend on Vercel, a Python FastAPI backend on Render, and a live cloud deployment with zero re-engineering required to onboard new tenant locations.",
-      "Integrated Twilio + Retell AI for the real-time voice agent, Firecrawl for franchise-site scraping, and the Claude API for LLM-based transcript parsing and structured lead extraction; backed by Supabase (Postgres + RLS).",
+      "Built a multi-tenant AI voice agent platform for solo franchise owners that autonomously answers inbound calls 24/7, captures structured lead data, and books trial sessions recovering enrollment leads previously lost to missed calls.",
+      "Engineered a post-call processing pipeline using Groq Whisper for transcription and Groq LLM for field extraction, converting raw call recordings into schema conformant lead records written to Postgres and replacing manual note-taking with automated structured capture.",
+      "Integrated Twilio telephony with Retell AI for real-time conversational voice inference and Firecrawl for sub-30s website knowledge ingestion, grounding each agent in tenant-specific content with zero re-engineering to onboard new locations.",
+      "Owned the end-to-end delivery across the stack - TypeScript/NextJS frontend on Vercel, Python/FastAPI backend on Render, and a multi-tenant Supabase Postgres schema with RLS enforcing per-tenant data isolation.",
     ],
   },
   {
@@ -18,8 +18,9 @@ const roles = [
     location: "Wilmington, MA",
     period: "January 2023 – July 2023",
     achievements: [
-      "Engineered low-latency C++/Qt applications for real-time analytical hardware, optimizing memory access patterns and UI rendering to improve responsiveness 35% across Linux and embedded targets.",
-      "Re-architected a legacy C++ codebase (10+ years old) into a modern modular system, reducing technical debt and extending product lifecycle.",
+      "Built multiple C++/Qt UI screens for handheld Raman analyzers and integrated them with the instrument backend to expose scan control and results to operators.",
+      "Optimized low-latency C++/Qt applications for real-time analytical hardware, restructuring memory access patterns and UI rendering to cut UI freeze duration during scans and file loads on Linux.",
+      "Reverse-engineered an undocumented 10 year old C++ codebase and refactored deep inheritance hierarchies into modular components with defined interfaces, isolating instrument control from UI logic",
     ],
   },
   {
@@ -28,10 +29,10 @@ const roles = [
     location: "Bangalore, India",
     period: "January 2022 – December 2022",
     achievements: [
-      "Spearheaded the SDLC of ChargerJi's MVP (iOS, Android, and web) by collaborating cross-functionally with product and client teams; successfully launched on schedule and under budget.",
-      "Containerized and deployed trained models via Docker and Kubernetes for low-latency inference services.",
+      "Spearheaded the SDLC of ChargerJi’s MVP (iOS, Android, and web) by collaborating cross-functionally with product and client teams to translate requirement; successfully launched the product on schedule and under budget.",
+      "Containerized model inference services with Docker and deployed them on Kubernetes.",
       "Directed iterative prototyping and QA testing phases that reduced post-launch defects by 30%, stabilized system uptime, and improved user retention in the first quarter.",
-      "Created CI/CD pipelines for a repeatable release workflow that enabled zero-downtime scaling to 200 early users.",
+      "Created CI/CD pipelines automating build and deployment for a repeatable release workflow through product's first 200 users.",
     ],
   },
 ];
