@@ -13,8 +13,16 @@ const projects: Project[] = [
     icon: Server,
     title: "MCP Servers for Agentic AI Tooling",
     description:
-      "Bridged the gap between LLM agents and live production systems by standing up MCP servers giving AI agents structured, callable access to real-time data. Authored tools across two domains: developer-platform analytics and a sales deal pipeline returning schema-validated JSON with reusable agent prompts. Programmed in Python (FastMCP) and TypeScript against the GitHub REST API; verified end-to-end via live agent integration in Claude Desktop.",
+      "Bridged the gap between LLM agents and live production systems by standing up 2 MCP servers giving AI agents structured, callable access to real-time data. Authored tools across two domains: developer-platform analytics and a sales deal pipeline returning schema-validated JSON with reusable agent prompts. Programmed in Python (FastMCP) and TypeScript against the GitHub REST API; verified end-to-end via live agent integration in Claude Desktop.",
     tags: ["Python", "FastMCP", "TypeScript", "MCP", "GitHub REST API", "Claude Desktop"],
+  },
+  {
+    icon: Type,
+    title: "Text Augmentation using LLM",
+    description:
+      "Text classification pipeline benchmarking GPT-2 data augmentation against SMOTE on the AG News dataset (120K records). Evaluated across four constructed imbalance patterns, surfacing a precision-recall tradeoff where unprompted generation hit 0.92 precision at 0.41 recall.",
+    tags: ["Python", "Hugging Face", "GPT-2", "Scikit-learn", "SMOTE", "Transformers"],
+    githubUrl: "https://github.com/Sejal135/Text-Augmentation-using-LLM"
   },
   {
     icon: ScanSearch,
@@ -25,19 +33,18 @@ const projects: Project[] = [
     githubUrl: "https://github.com/Sejal135/532Project"
   },
   {
+  icon: Gauge,
+  title: "Local AI Inference & Serving Benchmarks",
+  description:
+    "Served quantized 1B–3B LLMs (Llama 3.2, Phi-3 mini, Qwen 2.5) on Apple Silicon via Ollama and vLLM-metal, plus CUDA deployments on NVIDIA T4, working within an 8GB unified-memory budget. Built RAG and agentic workflows in LangChain behind a Dockerized FastAPI service, and benchmarked TTFT, inter-token latency, and throughput separately to diagnose small-model tool-calling failures.",
+  tags: ["Python", "Ollama", "vLLM", "LangChain", "FastAPI", "Docker"],
+  },
+  {
     icon: Spade,
     title: "Frontier Explorer: Poker AI Agent",
     description:
       "Hybrid agent combining α-β pruning with a CNN heuristic for real-time strategic play. Implemented k-best self-play with Elo ranking and Monte Carlo Tree Search (MCTS), increasing win rate by over 15%.",
     tags: ["Python", "PyTorch", "CNN", "MCTS"],
-  },
-  {
-    icon: Type,
-    title: "Text Augmentation using LLM",
-    description:
-      "Text classification pipeline using Meta-LLaMA 2-70b for data augmentation on the AG News dataset (120K records). Integrated RAG to improve generalization, achieving +18% Recall and +12% F1-score over SMOTE.",
-    tags: ["Python", "LLaMA 2", "RAG", "LlamaIndex", "Scikit-learn"],
-    githubUrl: "https://github.com/Sejal135/Text-Augmentation-using-LLMs"
   },
   {
     icon: Plane,
