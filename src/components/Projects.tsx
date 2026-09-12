@@ -17,6 +17,13 @@ const projects: Project[] = [
     tags: ["Python", "FastMCP", "TypeScript", "MCP", "GitHub REST API", "Claude Desktop"],
   },
   {
+  icon: Server,
+  title: "Local AI Inference & Serving Benchmarks",
+  description:
+    "Served quantized 1B–3B LLMs (Llama 3.2, Phi-3 mini, Qwen 2.5) on Apple Silicon via Ollama and vLLM-metal, plus CUDA deployments on NVIDIA T4, working within an 8GB unified-memory budget. Built RAG and agentic workflows in LangChain behind a Dockerized FastAPI service, and benchmarked TTFT, inter-token latency, and throughput separately to diagnose small-model tool-calling failures.",
+  tags: ["Python", "Ollama", "vLLM", "LangChain", "FastAPI", "Docker"],
+  },
+  {
     icon: Type,
     title: "Text Augmentation using LLM",
     description:
@@ -31,13 +38,6 @@ const projects: Project[] = [
       "Distributed image-processing pipeline using PySpark + Kafka to stream and preprocess 31K images. GPU-accelerated CLIP inference with Pinecone vector search achieving sub-second query times for 95% of requests.",
     tags: ["PySpark", "Kafka", "CLIP", "Pinecone", "LlamaIndex", "FastAPI"],
     githubUrl: "https://github.com/Sejal135/532Project"
-  },
-  {
-  icon: Gauge,
-  title: "Local AI Inference & Serving Benchmarks",
-  description:
-    "Served quantized 1B–3B LLMs (Llama 3.2, Phi-3 mini, Qwen 2.5) on Apple Silicon via Ollama and vLLM-metal, plus CUDA deployments on NVIDIA T4, working within an 8GB unified-memory budget. Built RAG and agentic workflows in LangChain behind a Dockerized FastAPI service, and benchmarked TTFT, inter-token latency, and throughput separately to diagnose small-model tool-calling failures.",
-  tags: ["Python", "Ollama", "vLLM", "LangChain", "FastAPI", "Docker"],
   },
   {
     icon: Spade,
